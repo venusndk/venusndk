@@ -7,34 +7,34 @@
     <rect x="24" y="50" width="432" height="1" fill="#1e293b"/>
     
       <text x="24" y="68" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">Python</text>
-      <text x="456" y="68" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">63.0%</text>
+      <text x="456" y="68" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">66.6%</text>
       <rect x="24" y="74" width="432" height="8" rx="4" fill="#1e293b"/>
-      <rect x="24" y="74" width="272.1445312816214" height="8" rx="4" fill="#3572A5"/>
+      <rect x="24" y="74" width="287.7831011031262" height="8" rx="4" fill="#3572A5"/>
     
       <text x="24" y="102" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">C#</text>
-      <text x="456" y="102" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">14.1%</text>
+      <text x="456" y="102" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">11.2%</text>
       <rect x="24" y="108" width="432" height="8" rx="4" fill="#1e293b"/>
-      <rect x="24" y="108" width="61.034798931809775" height="8" rx="4" fill="#7355dd"/>
+      <rect x="24" y="108" width="48.44082216560528" height="8" rx="4" fill="#7355dd"/>
     
-      <text x="24" y="136" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">TypeScript</text>
-      <text x="456" y="136" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">9.3%</text>
+      <text x="24" y="136" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">HTML</text>
+      <text x="456" y="136" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">7.6%</text>
       <rect x="24" y="142" width="432" height="8" rx="4" fill="#1e293b"/>
-      <rect x="24" y="142" width="40.27151243898337" height="8" rx="4" fill="#3178c6"/>
+      <rect x="24" y="142" width="32.81392481780536" height="8" rx="4" fill="#e34c26"/>
     
-      <text x="24" y="170" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">JavaScript</text>
-      <text x="456" y="170" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">7.7%</text>
+      <text x="24" y="170" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">TypeScript</text>
+      <text x="456" y="170" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">7.4%</text>
       <rect x="24" y="176" width="432" height="8" rx="4" fill="#1e293b"/>
-      <rect x="24" y="176" width="33.246670450365045" height="8" rx="4" fill="#f1e05a"/>
+      <rect x="24" y="176" width="31.961851378854213" height="8" rx="4" fill="#3178c6"/>
     
-      <text x="24" y="204" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">HTML</text>
-      <text x="456" y="204" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">4.5%</text>
+      <text x="24" y="204" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">JavaScript</text>
+      <text x="456" y="204" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">6.1%</text>
       <rect x="24" y="210" width="432" height="8" rx="4" fill="#1e293b"/>
-      <rect x="24" y="210" width="19.489186327956705" height="8" rx="4" fill="#e34c26"/>
+      <rect x="24" y="210" width="26.386521772340394" height="8" rx="4" fill="#f1e05a"/>
     
       <text x="24" y="238" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">CSS</text>
-      <text x="456" y="238" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">1.1%</text>
+      <text x="456" y="238" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">0.9%</text>
       <rect x="24" y="244" width="432" height="8" rx="4" fill="#1e293b"/>
-      <rect x="24" y="244" width="4.765344440976554" height="8" rx="4" fill="#663399"/>
+      <rect x="24" y="244" width="3.7820588690904082" height="8" rx="4" fill="#663399"/>
     
       <text x="24" y="272" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">Shell</text>
       <text x="456" y="272" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">0.2%</text>
